@@ -15,7 +15,7 @@ def reset_database():
         conn.execute(text("DROP SCHEMA public CASCADE;"))
         conn.execute(text("CREATE SCHEMA public;"))
         
-        # --- NEW LINE: Restore PostGIS spatial features ---
+        # Restore PostGIS spatial features
         conn.execute(text("CREATE EXTENSION IF NOT EXISTS postgis;"))
         
         conn.commit()
